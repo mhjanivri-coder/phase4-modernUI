@@ -1,0 +1,2 @@
+UI Phase 2 rebuilt on top of the actual UI Phase 1 package.
+Preserves sidebar, hero, and KPI layout while improving tabs, forms, tables, and responsive polish.

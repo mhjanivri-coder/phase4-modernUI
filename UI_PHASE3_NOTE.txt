@@ -1,0 +1,6 @@
+UI Phase 3 built on top of UI Phase 2 fixed package.
+- Added richer homepage widgets and visual analytics cards
+- Added chart-style operational snapshot bars
+- Added better empty states
+- Added mobile quick navigation strip
+- Logic unchanged
